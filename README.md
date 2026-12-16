@@ -10,7 +10,7 @@ Electrical engineering graduate (B.S., Texas State University, Dec. 2026), conce
 | [PoolMon](https://github.com/townesbrownt/poolmon) | ESP8266 pool monitor: ultrasonic water level with field calibration, temperature, weather, pump flow; HTTPS posting with offline cache | C++, ESP8266, Arduino |
 | [Foundation Monitoring System](https://github.com/townesbrownt/foundation-monitoring-system) | Senior design: modular foundation-movement monitor, 1 mm accuracy target (write-up) | Python, sensor fusion, Fusion 360 |
 | [SystemVerilog Processing Engine](https://github.com/townesbrownt/systemverilog-processing-engine) | Bus-based processor with integer and 4×4 matrix ALUs; v1→v3 rewrite: 0 latches, 44/44 self-checking tests, ~27→48 MHz on Artix-7 | SystemVerilog, Vivado, Verilator, Python |
-| [8-Bit CMOS Ripple Carry Adder](https://github.com/townesbrownt/cmos-8bit-ripple-carry-adder) | Full-custom layout at 1 V from a self-built standard-cell library | Microwind, CMOS |
+| [8-Bit CMOS Ripple Carry Adder](https://github.com/townesbrownt/cmos-8bit-ripple-carry-adder) | Team project: transistor-level design and Microwind layout at 1 V; 9.10 ns post-layout carry-out | LTspice, Microwind, CMOS |
 | [Sensor Analysis Dashboard](https://github.com/townesbrownt/sensor-analysis-dashboard) | Streamlit workbench for long sensor logs: drift, reference tracking with held-out MAE/RMSE, raw vs filtered, publication export | Python, Streamlit, pandas, Plotly |
 
 **Tools:** Python · C/C++ (bare-metal ARM Cortex-A9, ESP32) · SystemVerilog · Vivado / Vitis · LTspice · Microwind · Fusion 360 · oscilloscopes, DMMs, function generators
