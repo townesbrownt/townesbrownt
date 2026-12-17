@@ -6,14 +6,14 @@ Electrical engineering graduate (B.S., Texas State University, Dec. 2026), conce
 
 | Project | What it is | Stack |
 | --- | --- | --- |
+| [Foundation Monitoring System](https://github.com/townesbrownt/foundation-monitoring-system) | Senior design (sponsored, under NDA): foundation-movement monitor, 1 mm target; I built the ground-truth test platform and data processing | ESP32, Python, MQTT, Fusion 360 |
+| [SystemVerilog Processing Engine](https://github.com/townesbrownt/systemverilog-processing-engine) | Bus-based processor with integer and 4×4 matrix ALUs; v1→v3 rewrite: 0 latches, 44/44 self-checking tests, ~27→48 MHz on Artix-7 | SystemVerilog, Vivado, Verilator, Python |
+| [Sensor Analysis Dashboard](https://github.com/townesbrownt/sensor-analysis-dashboard) | Streamlit workbench for long sensor logs: drift, reference tracking with held-out MAE/RMSE, raw vs filtered, publication export | Python, Streamlit, pandas, Plotly |
+| [8-Bit CMOS Ripple Carry Adder](https://github.com/townesbrownt/cmos-8bit-ripple-carry-adder) | Team project: transistor-level design and Microwind layout at 1 V; 9.10 ns post-layout carry-out | LTspice, Microwind, CMOS |
 | [RF Drone Sentinel](https://github.com/townesbrownt/rf-drone-sentinel) | Receive-only detector for ExpressLRS drone links in the 902–928 MHz band: polyphase channelizer + CFAR, hop-pattern classifier (14/14 drone scenes, 96% precision, simulated); FPGA channelizer in progress | Python, NumPy, DSP, scikit-learn |
 | [GNSS Interference Hunter](https://github.com/townesbrownt/gnss-interference-hunter) | Detects GPS jamming and spoofing in public ADS-B data and localizes jammers (2.7 km median error on synthetic jammers); in progress | Python, DuckDB, Parquet, H3, SciPy |
 | [Sunshine Mail](https://github.com/townesbrownt/sunshine-mail) | Wi-Fi touchscreen mailbox: ESP32 firmware, servo flag, verified-TLS cloud backend, 33 automated tests | C++, ESP32, PlatformIO, JavaScript, Cloudflare Workers |
 | [PoolMon](https://github.com/townesbrownt/poolmon) | ESP8266 pool monitor: ultrasonic water level with field calibration, temperature, weather, pump flow; HTTPS posting with offline cache | C++, ESP8266, Arduino |
-| [Foundation Monitoring System](https://github.com/townesbrownt/foundation-monitoring-system) | Senior design (sponsored, under NDA): foundation-movement monitor, 1 mm target; I built the ground-truth test platform and data processing | ESP32, Python, MQTT, Fusion 360 |
-| [SystemVerilog Processing Engine](https://github.com/townesbrownt/systemverilog-processing-engine) | Bus-based processor with integer and 4×4 matrix ALUs; v1→v3 rewrite: 0 latches, 44/44 self-checking tests, ~27→48 MHz on Artix-7 | SystemVerilog, Vivado, Verilator, Python |
-| [8-Bit CMOS Ripple Carry Adder](https://github.com/townesbrownt/cmos-8bit-ripple-carry-adder) | Team project: transistor-level design and Microwind layout at 1 V; 9.10 ns post-layout carry-out | LTspice, Microwind, CMOS |
-| [Sensor Analysis Dashboard](https://github.com/townesbrownt/sensor-analysis-dashboard) | Streamlit workbench for long sensor logs: drift, reference tracking with held-out MAE/RMSE, raw vs filtered, publication export | Python, Streamlit, pandas, Plotly |
 
 **Tools:** Python · C/C++ (bare-metal ARM Cortex-A9, ESP32) · SystemVerilog · DSP (polyphase filter banks, CFAR) · Vivado / Vitis · LTspice · Microwind · Fusion 360 · oscilloscopes, DMMs, function generators
 
