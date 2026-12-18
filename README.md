@@ -1,4 +1,4 @@
-### Hi, I'm Townes 👋
+### Hi, I'm Townes 
 
 Electrical engineering graduate (B.S., Texas State University, Dec. 2026), concentration in Micro and Nano Devices, minor in Applied Mathematics. I like work that crosses hardware and software: embedded firmware, digital design and verification, and test data.
 
